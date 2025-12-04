@@ -13,13 +13,13 @@ function App() {
     avatarUrl: "React_labs/component-library/src/components/UserProfileCard/lil-ron.png"
 
   }
-  const mockProduct() {
-    id: oneninefour;
-    name: car;
-    price: 85488;
-    description: Audi RQS;
-    imageUrl?: "";
-    inStock: true;
+  const mockProduct = {
+    id: "oneninefour",
+    name: "car",
+    price: 85488,
+    description: "Audi RQS",
+    imageUrl: "React_labs/component-library/src/rsq8.png",
+    inStock: true,
   }
 
 
@@ -61,11 +61,8 @@ function App() {
       showDescription={true}
       showStockStatus={true}
       onAddToCart={(ProductId) => alert(`New product: ${ProductId}`)}>
-      </ProductDisplay>
       <p>new product</p>
-
-    
-      
+      </ProductDisplay>
      </>
   );
 }

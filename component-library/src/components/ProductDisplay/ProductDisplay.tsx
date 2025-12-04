@@ -8,7 +8,6 @@ export interface Product {
   imageUrl?: string;
   inStock: boolean;
 }
- 
 export interface ProductDisplayProps {
   product: Product;
   showDescription?: boolean;
@@ -18,7 +17,7 @@ export interface ProductDisplayProps {
 }
 const ProductDisplay = (props: ProductDisplayProps) => {
   return (
-    <div>
+    <div className='product-display'>
       <h2>{props.product.name}</h2>
       {props.children}
       <p>Price: ${props.product.price}</p>

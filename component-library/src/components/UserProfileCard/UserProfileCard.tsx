@@ -5,7 +5,6 @@ export interface User {
   role: string;
   avatarUrl?: string;
 }
- 
 export interface UserProfileCardProps {
   user: User;
   showEmail?: boolean;
