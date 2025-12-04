@@ -1,4 +1,5 @@
 import AlertBox from "./components/AlertBox/AlertBox";
+import ProductDisplay from "./components/ProductDisplay/ProductDisplay";
 import UserProfileCard from "./components/UserProfileCard/UserProfileCard";
 import "./App.css";
 
@@ -10,6 +11,15 @@ function App() {
     email: "Lukeskywalker@yourdaddy.com",
     role: "Jedi-master",
     avatarUrl: "React_labs/component-library/src/components/UserProfileCard/lil-ron.png"
+
+  }
+  const mockProduct() {
+    id: oneninefour;
+    name: car;
+    price: 85488;
+    description: Audi RQS;
+    imageUrl?: "";
+    inStock: true;
   }
 
 
@@ -46,6 +56,13 @@ function App() {
       onEdit={(userId) => alert(`Edit user id: ${userId}`)}>
       <p>MySpace user profile</p>
       </UserProfileCard>
+      <ProductDisplay
+      product={mockProduct}
+      showDescription={true}
+      showStockStatus={true}
+      onAddToCart={(ProductId) => alert(`New product: ${ProductId}`)}>
+      </ProductDisplay>
+      <p>new product</p>
 
     
       
