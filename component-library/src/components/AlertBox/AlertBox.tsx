@@ -1,20 +1,22 @@
+ import React from 'react';
 
 export type AlertType = 'success' | 'error' | 'warning' | 'info';
  
-export interface AlertBoxProps {
-  alertType: AlertType;
+export interface AlertBoxProp {
+  type: AlertType;
   message: string;
   onClose?: () => void;
   children?: React.ReactNode;
 }
-export default function AlertBox({ alertType, message, onClose, children }: AlertBoxProps) {
-
+function AlertBox(props: AlertBoxProp) {
   return (
     <>
-    <p>{message}(type: {alertType})</p>
-    {children}
-    <button type="button" onClick={onClose}>Close</button>
+    <div className="alert-type"></div>
+    <h1>{props.message}</h1>
+
+    {props.onClose && (<button className="button" onClick={props.onClose}>Close</button>)}
+    {props.children}
     </>
   );
 }
- 
+export default AlertBox;
