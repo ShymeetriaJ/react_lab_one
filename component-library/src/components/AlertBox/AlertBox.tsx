@@ -14,7 +14,7 @@ function AlertBox(props: AlertBoxProp) {
     <div className="alert-type"></div>
     <h1>{props.message}</h1>
 
-    {props.onClose && (<button className="button" onClick={props.onClose}>Close</button>)}
+    {props.onClose && (<button className="button" onClick={props.onClose}>Your age</button>)}
     {props.children}
     </>
   );
