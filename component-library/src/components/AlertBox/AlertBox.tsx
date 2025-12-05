@@ -11,11 +11,10 @@ export interface AlertBoxProp {
 function AlertBox(props: AlertBoxProp) {
   return (
     <>
-    <div className={`alert-type-alert-${props.type}`}></div>
-    <h1 className='textone'>{props.message}</h1>
-
-    {props.onClose && (<button className="button" onClick={props.onClose}>Your age</button>)}
-    {props.children}
+    <div className={`alert-type-alert-${props.type}`}></div> // alert box prop
+    <h1 className='textone'>{props.message}</h1>             // alert box message
+    {props.onClose && (<button className="button" onClick={props.onClose}>Your age</button>)}  // button to show message
+    {props.children} // prop for extra information
     </>
   );
 }
